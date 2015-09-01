@@ -3,13 +3,13 @@
   __### EDT__
 
 
-  __### GANTT__
+  __GANTT__
 
 
-  __### Plan de Riesgos__
+  __Plan de Riesgos__
 
 
-  __### Ejemplo de Cuadro de Riesgos__
+  __ Ejemplo de Cuadro de Riesgos__
 
 **Riesgo**	| **Mitigación** | **Reacción**
   --------------|----------------|--------------
@@ -21,10 +21,10 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 
 
-__### Product Backlog inicial__ 
+__Product Backlog inicial__ 
 
-__### Sprint Backlog__ 
+__ Sprint Backlog__ 
 
-__### Prototipos (wireframes)__ 
+__ Prototipos (wireframes)__ 
 
-__### Diagrama de Casos de Uso__ 
+__ Diagrama de Casos de Uso__ 
