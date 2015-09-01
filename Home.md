@@ -9,7 +9,7 @@
   *__Plan de Riesgos__
 
 
-  *__ Ejemplo de Cuadro de Riesgos__
+  *__Ejemplo de Cuadro de Riesgos__
 
 **Riesgo**	| **Mitigación** | **Reacción**
   --------------|----------------|--------------
@@ -23,8 +23,8 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 *__Product Backlog inicial__ 
 
-*__ Sprint Backlog__ 
+*__Sprint Backlog__ 
 
-*__ Prototipos (wireframes)__ 
+*__Prototipos (wireframes)__ 
 
-*__ Diagrama de Casos de Uso__ 
+*__Diagrama de Casos de Uso__ 
