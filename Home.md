@@ -1,5 +1,5 @@
-##VetGuide
-#Plan de proyecto
+##VetGuide :dog:
+#Plan de proyecto :neckbeard:
   *EDT
 
 
@@ -25,6 +25,6 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 *_Sprint Backlog_ 
 
-*_Prototipos (wireframes)_ 
+_Prototipos (wireframes)_ 
 
 *_Diagrama de Casos de Uso_ 
