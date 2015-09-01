@@ -1,8 +1,14 @@
 ##VetGuide
 #Plan de proyecto
   *EDT
+
+
   *GANTT
+
+
   *Plan de Riesgos
+
+
   *Ejemplo de Cuadro de Riesgos
 
 **Riesgo**	| **Mitigación** | **Reacción**
