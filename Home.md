@@ -1,15 +1,15 @@
-#VetGuide :dog:
-##Plan de proyecto :neckbeard:
-  __###EDT__
+# VetGuide :dog:
+## Plan de proyecto :neckbeard:
+  __### EDT__
 
 
-  __###GANTT__
+  __### GANTT__
 
 
-  __###Plan de Riesgos__
+  __### Plan de Riesgos__
 
 
-  __###Ejemplo de Cuadro de Riesgos__
+  __### Ejemplo de Cuadro de Riesgos__
 
 **Riesgo**	| **Mitigación** | **Reacción**
   --------------|----------------|--------------
@@ -21,10 +21,10 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 
 
-__###Product Backlog inicial__ 
+__### Product Backlog inicial__ 
 
-__###Sprint Backlog__ 
+__### Sprint Backlog__ 
 
-__###Prototipos (wireframes)__ 
+__### Prototipos (wireframes)__ 
 
-__###Diagrama de Casos de Uso__ 
+__### Diagrama de Casos de Uso__ 
