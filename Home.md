@@ -1,12 +1,12 @@
 ##VetGuide :dog:
 #Plan de proyecto :neckbeard:
-  *EDT
+  __*EDT__
 
 
-  *GANTT
+  *__GANTT__
 
 
-  *Plan de Riesgos
+  *__Plan de Riesgos__
 
 
   *Ejemplo de Cuadro de Riesgos
