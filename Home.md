@@ -21,10 +21,10 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 
 
-***Product Backlog inicial** 
+*_Product Backlog inicial_ 
 
-***Sprint Backlog** 
+*_Sprint Backlog_ 
 
-***Prototipos (wireframes)** 
+*_Prototipos (wireframes)_ 
 
-***Diagrama de Casos de Uso** 
+*_Diagrama de Casos de Uso_ 
