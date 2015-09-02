@@ -1,4 +1,4 @@
-![](https://drive.google.com/a/ulima.pe/file/d/0B-AYlpxuxUx8LTN1NFBDTklYcXM/view?usp=sharing)
+![](https://drive.google.com/open?id=0B-AYlpxuxUx8LTN1NFBDTklYcXM)
 
 # VetGuide 
 ## Plan de proyecto :neckbeard:
