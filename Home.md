@@ -1,4 +1,4 @@
-![](C:\Users\Sandra\Desktop\sw2) 
+
 
 # VetGuide 
 ## Plan de proyecto :neckbeard:
