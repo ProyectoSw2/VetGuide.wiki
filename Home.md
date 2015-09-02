@@ -5,8 +5,7 @@
 
   *__GANTT__
 
-[Gantt](https://drive.google.com/open?id=0B-AYlpxuxUx8YktWaUl2R25MS2M)
-
+![](https://drive.google.com/open?id=0B0KKIhymEd_maW15LUZZSGNMd1k)
   *__Plan de Riesgos__
 
 
