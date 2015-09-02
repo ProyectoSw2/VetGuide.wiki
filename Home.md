@@ -1,4 +1,6 @@
-# VetGuide :dog:
+![](C:\Users\Sandra\Desktop\sw2) 
+
+# VetGuide 
 ## Plan de proyecto :neckbeard:
   *__EDT__
 
