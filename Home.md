@@ -1,11 +1,10 @@
-![](https://drive.google.com/open?id=0B0KKIhymEd_mM0ZEcUhDNzhDdlE)
-
 # VetGuide 
 ## Plan de proyecto :neckbeard:
   *__EDT__
 
 
   *__GANTT__
+
 
 
   *__Plan de Riesgos__
