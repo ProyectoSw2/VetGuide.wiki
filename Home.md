@@ -10,15 +10,15 @@
 ![](https://cloud.githubusercontent.com/assets/13999776/9648636/3a899df6-51b0-11e5-87bc-1cab5de40ad3.png)
   
 
-  *__Plan de Riesgos__
-
-
-  *__Ejemplo de Cuadro de Riesgos__
+  *__Cuadro de Riesgos__
 
 **Riesgo**	| **Mitigación** | **Reacción**
   --------------|----------------|--------------
-Bajo conocimiento de Android |	Asistir a taller de Android |	Tomar más horas de las planificadas
-Demora en el despliegue de la app en los markets |	Planificar con 5 días como mínimo el despliegue	| Enviar un mail a Apple para acelerar la verificación.
+Bajo conocimiento de Android |	Asistir a taller de Android e investigar por cuenta propia del grupo, apoyarnos en el material prometido por el profesor |	Tomar más horas de las planificadas para incluir la capacitación
+Demora en el despliegue de la app en los markets |	Investigar el tiempo promedio de demora y planificar con los días de anticipación necesarios	| Enviar un mail a Apple (de ser necesario y urgente para cumplir frente a la respectiva deadline) para acelerar la verificación.
+Rechazo de modelo de negocio por parte de veterinarias | Ofrecer un precio de afiliación o comisiones razonables y bien negociadas | Solicitar reuniones con directores de la clínica
+
+
 
 
 
