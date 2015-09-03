@@ -51,4 +51,4 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 *__Diagrama de Casos de Uso__ 
 
-[Prototipo 10 ](https://drive.google.com/open?id=0B1R9hsXKKnLBaDBZbzVFcTA3emM)
+[Casos de uso ](https://drive.google.com/open?id=0B0KKIhymEd_mNldsUm5MYV83NXc)
