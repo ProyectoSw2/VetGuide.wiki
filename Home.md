@@ -32,7 +32,9 @@ Exceder los free trials | Buscar afiliaciones de manera más insistente | Tratar
 ![](https://cloud.githubusercontent.com/assets/14064459/9650828/0c4baf10-51ce-11e5-8072-b6b50d4be460.png)
 
 *__Sprint Backlog__ 
+
 ![](https://cloud.githubusercontent.com/assets/14064459/9650829/0d68dbfc-51ce-11e5-851d-46ab4df5e6a0.png)
+
 *__Prototipos (wireframes)__ 
 
 ![Prototipo 1](https://cloud.githubusercontent.com/assets/13999776/9648734/5af57d98-51b1-11e5-8436-d02d54af5160.PNG)    ![Prototipo 2](https://cloud.githubusercontent.com/assets/13999776/9648735/5af5fc0a-51b1-11e5-8f09-800249f5930e.PNG)  
