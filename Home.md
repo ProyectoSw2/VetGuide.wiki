@@ -3,6 +3,7 @@
 ## Plan de proyecto :neckbeard:
   *__EDT__
 
+![edt](https://cloud.githubusercontent.com/assets/14064459/9649663/9831a7e8-51bd-11e5-9d51-7bd656019963.PNG)
 
   *__GANTT__
 
