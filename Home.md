@@ -1,12 +1,12 @@
 ![](https://cloud.githubusercontent.com/assets/13999776/9648616/1f99cb56-51b0-11e5-9f2a-29b6ff9185fe.PNG)
-# VetGuide 
+
 ## Plan de proyecto :neckbeard:
   *__EDT__
 
 
   *__GANTT__
 
-[Gantt-SW2](https://drive.google.com/open?id=0B0KKIhymEd_maW15LUZZSGNMd1k)
+![](https://cloud.githubusercontent.com/assets/13999776/9648636/3a899df6-51b0-11e5-87bc-1cab5de40ad3.png)
   
 
   *__Plan de Riesgos__
