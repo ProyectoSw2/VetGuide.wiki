@@ -29,6 +29,7 @@ Exceder los free trials | Buscar afiliaciones de manera más insistente | Tratar
 
 *__Product Backlog inicial__ 
 
+![https://drive.google.com/file/d/0B0KKIhymEd_meEY4Y1lIaDlMRGM/view?usp=sharing]
 ![](https://cloud.githubusercontent.com/assets/14064459/9650828/0c4baf10-51ce-11e5-8072-b6b50d4be460.png)
 
 *__Sprint Backlog__ 
