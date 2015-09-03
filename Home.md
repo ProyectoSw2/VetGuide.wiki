@@ -26,6 +26,8 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 *__Product Backlog inicial__ 
 
+![Link a Drive](https://drive.google.com/file/d/0B0KKIhymEd_meEY4Y1lIaDlMRGM/view?usp=sharing)
+
 *__Sprint Backlog__ 
 
 *__Prototipos (wireframes)__ 
