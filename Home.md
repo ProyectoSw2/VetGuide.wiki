@@ -30,7 +30,7 @@ Demora en el despliegue de la app en los markets |	Planificar con 5 días como m
 
 *__Prototipos (wireframes)__ 
 
-![Prototipo 1](https://cloud.githubusercontent.com/assets/13999776/9648734/5af57d98-51b1-11e5-8436-d02d54af5160.PNG)
+![Prototipo 1](https://cloud.githubusercontent.com/assets/13999776/9648734/5af57d98-51b1-11e5-8436-d02d54af5160.PNG)    ![Prototipo 2](https://cloud.githubusercontent.com/assets/13999776/9648735/5af5fc0a-51b1-11e5-8f09-800249f5930e.PNG)
 
 [Prototipo 2: ](https://drive.google.com/open?id=0B0KKIhymEd_mS1R6UWtENDc4Qm8)
 
