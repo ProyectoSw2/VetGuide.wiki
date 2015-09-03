@@ -1,3 +1,4 @@
+![](https://cloud.githubusercontent.com/assets/13999776/9648616/1f99cb56-51b0-11e5-9f2a-29b6ff9185fe.PNG)
 # VetGuide 
 ## Plan de proyecto :neckbeard:
   *__EDT__
