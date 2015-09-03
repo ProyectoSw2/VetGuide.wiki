@@ -37,7 +37,7 @@ Exceder los free trials | Buscar afiliaciones de manera más insistente | Tratar
 
 ![](https://cloud.githubusercontent.com/assets/14064459/9650829/0d68dbfc-51ce-11e5-851d-46ab4df5e6a0.png)
 
-![product backlog and sprint backlog](https://drive.google.com/file/d/0B0KKIhymEd_meEY4Y1lIaDlMRGM/view?usp=sharing)
+![product backlog and sprint backlog] https://drive.google.com/file/d/0B0KKIhymEd_meEY4Y1lIaDlMRGM/view?usp=sharing
 
 *__Prototipos (wireframes)__ 
 
