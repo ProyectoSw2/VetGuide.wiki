@@ -43,9 +43,9 @@ Exceder el uso de recursos del servicio de hosting | Ahorrar para pagar por un a
 
 Link a discusión sobre prototipos: https://drive.google.com/file/d/0Bwz0JZgjIXoUU2p3NFpNc1BHdk0/view?usp=sharing
 
-![Prototipo 1](https://cloud.githubusercontent.com/assets/13999776/9648734/5af57d98-51b1-11e5-8436-d02d54af5160.PNG)    ![Prototipo 2](https://cloud.githubusercontent.com/assets/13999776/9648735/5af5fc0a-51b1-11e5-8f09-800249f5930e.PNG)  
-![Prototipo3](https://cloud.githubusercontent.com/assets/13999776/9648736/5af627e8-51b1-11e5-9a96-b6085c02ac8a.PNG) ![Prototipo 4](https://cloud.githubusercontent.com/assets/13999776/9648737/5af78692-51b1-11e5-9d3c-ae3e25e30fee.PNG) ![Prototipo 5](https://cloud.githubusercontent.com/assets/13999776/9648738/5af98ef6-51b1-11e5-8d43-1639efd2bf5c.PNG)![Prototipo 6](https://cloud.githubusercontent.com/assets/13999776/9648729/5ae22202-51b1-11e5-93b8-57fa3ea8cdd6.PNG) ![Prototipo 7](https://cloud.githubusercontent.com/assets/13999776/9648730/5ae3dcd2-51b1-11e5-9c11-74aa1fbea2c0.PNG)
-![Prototipo 8](https://cloud.githubusercontent.com/assets/13999776/9648731/5ae4b2b0-51b1-11e5-8311-ec7f994d549d.PNG) ![Prototipo 9](https://cloud.githubusercontent.com/assets/13999776/9648732/5ae61f74-51b1-11e5-87ed-8dc48ab48c44.PNG) ![Prototipo 10] (https://cloud.githubusercontent.com/assets/13999776/9648733/5ae9a5d6-51b1-11e5-8274-043ed0d301d5.PNG)
+![Prototipo 1]
+
+![](https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk5CZ242Z204SEc4R2IzVmVKWFU)
 
 
 
