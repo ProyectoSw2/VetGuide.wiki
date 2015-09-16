@@ -15,9 +15,9 @@
 **Riesgo**	| **Mitigación** | **Reacción**
   --------------|----------------|--------------
 Bajo conocimiento de Android |	Asistir a taller de Android e investigar por cuenta propia del grupo, apoyarnos en el material prometido por el profesor |	Tomar más horas de las planificadas para incluir la capacitación
-Demora en el despliegue de la app en los markets |	Investigar el tiempo promedio de demora y planificar con los días de anticipación necesarios	| Enviar un mail a Apple (de ser necesario y urgente para cumplir frente a la respectiva deadline) para acelerar la verificación.
-Rechazo de modelo de negocio por parte de veterinarias | Ofrecer un precio de afiliación o comisiones razonables y bien negociadas | Solicitar reuniones con directores de la clínica
-Exceder los free trials | Buscar afiliaciones de manera más insistente | Tratar de pagar como una inversión inicial o agregar banners publicitarios para que la aplicación siga a flote
+Actualizaciones pueden ser complejas y demorar | Seguir buenas prácticas y patrones de diseño para lograr bajo acoplamiento y alta cohesión | Desarrollar las actualizaciones bajo el paradigma antes mencionado.
+Bug interno no detectado en el testing | Periodo de prueba debe ser decente (1 semana mínimo de uso continuo) | Parchar el bug
+Exceder el uso de recursos del servicio de hosting | Ahorrar para pagar por un aumento | Pagar para aumentar la capacidad del servicio.
 
 
 
