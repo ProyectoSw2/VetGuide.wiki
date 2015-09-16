@@ -45,7 +45,7 @@ Link a discusión sobre prototipos: https://drive.google.com/file/d/0Bwz0JZgjIXo
 
 ![Prototipo 1]
 
-![](https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk5CZ242Z204SEc4R2IzVmVKWFU)
+https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk5CZ242Z204SEc4R2IzVmVKWFU
 
 
 
