@@ -52,4 +52,3 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 
 *__Diagrama de Entidad-Relacion__ 
 
-![der](https://cloud.githubusercontent.com/assets/14064459/9922434/1edf2b30-5cae-11e5-98a7-5f61eaa19561.png)
