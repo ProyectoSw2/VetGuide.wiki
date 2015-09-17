@@ -7,7 +7,7 @@
 
   *__GANTT__
 
-![](https://cloud.githubusercontent.com/assets/13999776/9648636/3a899df6-51b0-11e5-87bc-1cab5de40ad3.png)
+![](https://cloud.githubusercontent.com/assets/13999776/9922290/1ff45d9e-5cac-11e5-86f8-a8b90edcc68b.png)
   
 
   *__Cuadro de Riesgos__
