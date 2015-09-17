@@ -35,7 +35,7 @@ Listos en jira
 
 Link a discusión sobre prototipos: https://drive.google.com/file/d/0Bwz0JZgjIXoUU2p3NFpNc1BHdk0/view?usp=sharing
 
-![Prototipo 1]
+*__Prototipos (wireframes)__ 
 
 https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk5CZ242Z204SEc4R2IzVmVKWFU
 
