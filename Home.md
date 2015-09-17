@@ -45,5 +45,4 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 
 *__Diagrama de Casos de Uso__ 
 
-
-![dcus](https://cloud.githubusercontent.com/assets/14064459/9649007/85ace79e-51b4-11e5-8663-9a46ddcf0968.JPG)
+![dcus](https://cloud.githubusercontent.com/assets/14064459/9921888/297007dc-5ca8-11e5-9b0f-1452cab406ff.jpg)
