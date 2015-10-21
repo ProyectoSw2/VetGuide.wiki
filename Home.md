@@ -59,10 +59,17 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Modelo de dominio__
+
 *__Arquitectura en grande__
+
 *__Diagrama de secuencia de caso de uso complejo__
+
 *__Documento de comunicacion (interfaces front-back)__
+
 *__Actas de reunion scrum weekly__
+
 *__Documento de arquitectura__
+
 *__Artefacto de la retrospectiva agil del proyecto__
+
 *__Plan de pruebas__
