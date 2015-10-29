@@ -50,7 +50,7 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 
 
 
-*__Diagrama de Entidad-Relacion__ 
+*__Diagrama de Entidad-Relacion (Modelo de dominio)__ 
 
 ![der-v2](https://cloud.githubusercontent.com/assets/14064459/9923387/088997c4-5cba-11e5-9217-e7c8d1138c0d.png)
 
@@ -58,18 +58,16 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 *__Scrum weekly__
 https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
-*__Modelo de dominio__
-
 *__Arquitectura en grande__
 
 *__Diagrama de secuencia de caso de uso complejo__
 
-*__Documento de comunicacion (interfaces front-back)__
+*__Documento de comunicación (interfaces front-back)__
 
-*__Actas de reunion scrum weekly__
+*__Actas de reunión scrum weekly__
 
 *__Documento de arquitectura__
 
-*__Artefacto de la retrospectiva agil del proyecto__
+*__Artefacto de la retrospectiva ágil del proyecto__
 
 *__Plan de pruebas__
