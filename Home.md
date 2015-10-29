@@ -59,6 +59,7 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Arquitectura en grande__
+![image](https://cloud.githubusercontent.com/assets/12487538/10829093/1417dcf6-7e46-11e5-8174-09aa8cd90fd6.png)
 
 *__Diagrama de secuencia de caso de uso complejo__
 
