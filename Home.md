@@ -65,7 +65,8 @@ https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Documento de comunicación (interfaces front-back)__
 
-*__Actas de reunión scrum weekly__
+
+
 
 *__Documento de arquitectura__
 
