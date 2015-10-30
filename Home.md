@@ -52,7 +52,7 @@ https://drive.google.com/open?id=0B0KKIhymEd_mfks0d1pzRE5RQUV3MFBYdVhKWDczbmdFMk
 
 *__Diagrama de Entidad-Relacion (Modelo de dominio)__ 
 
-
+https://cloud.githubusercontent.com/assets/14064459/10838147/ef9e63f0-7e8f-11e5-99be-ad7cf9a58def.png
 
 *__Scrum weekly__
 https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
