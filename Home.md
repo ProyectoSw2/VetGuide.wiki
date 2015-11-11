@@ -58,9 +58,11 @@ https://cloud.githubusercontent.com/assets/14064459/10838147/ef9e63f0-7e8f-11e5-
 https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Arquitectura en grande__
-![image](https://cloud.githubusercontent.com/assets/12487538/10829093/1417dcf6-7e46-11e5-8174-09aa8cd90fd6.png)
+![diagrama de arquitectura1](https://cloud.githubusercontent.com/assets/14064459/11106445/4e3ff07c-88a4-11e5-9f90-c2988679953e.jpg)
 
 *__Diagrama de secuencia de caso de uso complejo__
+
+
 
 *__Documento de comunicación (interfaces front-back)__
 
