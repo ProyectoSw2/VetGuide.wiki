@@ -71,6 +71,9 @@ https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Documento de arquitectura__
 
+
+https://drive.google.com/file/d/0ByO-p4gLQfwUbWkwUmxVb19kYTA/view?usp=sharing
+
 *__Artefacto de la retrospectiva ágil del proyecto__
 
 *__Plan de pruebas__
