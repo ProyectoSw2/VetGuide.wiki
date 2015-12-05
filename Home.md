@@ -62,7 +62,7 @@ https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Diagrama de secuencia de caso de uso complejo__
 
-
+![diagrama de secuencia1](https://cloud.githubusercontent.com/assets/14064459/11605060/0792ed32-9ac4-11e5-9fa1-ebe7250fc5ea.jpg)
 
 *__Documento de comunicación (interfaces front-back)__
 
