@@ -77,6 +77,6 @@ La comunicación entre el back y el front se da mediante:
 
 *__Documento de arquitectura__
 
+https://docs.google.com/document/d/1HM9ZrwHSDZcj6E9EUrSRCIve7N2Xgbdod3_k-w0Z2x0/edit?usp=sharing
 
-*__Artefacto de la retrospectiva ágil del proyecto__
 
