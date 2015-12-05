@@ -66,14 +66,17 @@ https://drive.google.com/file/d/0Bwz0JZgjIXoUeVRQdThFaGZGczQ/view?usp=sharing
 
 *__Documento de comunicación (interfaces front-back)__
 
+La comunicación entre el back y el front se da mediante:
+- Login(correo,password) se le da en el Boton de Login 
+- Link de Registro --> Nos llevara a una pantalla donde se prodra registrar (Nombre, apellido, correo, password), inmediatamente se le da en el Boton de Registrar y automaticamente se llena la BD con la informacion de registro.
+- Una vez que se ingresa por el login y se valida el usuario y el password, se ingresara a una patalla de inicio:
+  -  Desplegando el drawable al tocar la pantalla y deslizarlo hacia la derecha
+  -  Se puede ver un menu en donde cada uno llevara a directamente a una pantalla dependiendo de la ruta asignada.
 
 
 
 *__Documento de arquitectura__
 
 
-https://drive.google.com/file/d/0ByO-p4gLQfwUbWkwUmxVb19kYTA/view?usp=sharing
-
 *__Artefacto de la retrospectiva ágil del proyecto__
 
-*__Plan de pruebas__
